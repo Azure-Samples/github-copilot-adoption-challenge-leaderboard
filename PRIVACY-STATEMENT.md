@@ -1,7 +1,7 @@
 # Security and Privacy Statement
 ## Microsoft Leaderboard App
 
-This Leaderboard App is not a Microsoft product. Microsoft has provided the compiled binaries for customer use; it is not an open-source project. The following is not an official Microsoft statement but a description of the app's functionality and the deployment guidance we provide.
+This Leaderboard App is published by Microsoft as a public sample repository. Customers may review, adapt, and deploy the code in their own Azure environment. It is not an official Microsoft product or managed service. This document is not a formal Microsoft Privacy Statement; it describes the app's architecture, deployment model, and privacy/security considerations when deployed by customers.
 
 ## Customer-Controlled Deployment
 
@@ -17,7 +17,7 @@ The app is intended solely for non-production use, with a limited lifetime tied 
 
 ## Personally Identifiable Information (PII)
 
-The app processes only the information required for leaderboard functionality (e.g., participant names, team assignments) as entered by users. No additional PII is collected by the app and no data is stored by Microsoft since it is deployed into customer environment. Authentication and user profile details leverage Microsoft Entra ID (formerly Azure Active Directory) and remain within your environment.
+The app processes only the information required for leaderboard functionality—participant names, email addresses, GitHub handles, Microsoft Learn handles, and team assignments—as entered by users. No additional PII is collected by the app and no data is stored by Microsoft since it is deployed into the customer's environment. Authentication and user profile details leverage Microsoft Entra ID (formerly Azure Active Directory) and remain within your environment.
 
 ## Authentication & Secrets Management
 
